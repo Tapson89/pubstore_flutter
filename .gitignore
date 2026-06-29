@@ -27,6 +27,7 @@ migrate_working_dir/
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
@@ -43,3 +44,23 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Secrets and credentials
+*.env
+.env.*
+*.jks
+*.keystore
+key.properties
+*.pem
+*.p12
+*.key
+
+# Firebase / Google Services config
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# Credentials and service accounts
+credentials.json
+service-account*.json
+**/secrets/

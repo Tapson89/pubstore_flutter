@@ -1,7 +1,16 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
+import 'package:pubstore_flutter/core/error_handler.dart';
 
 void main() {
-  runApp(const MyApp());
+  WidgetsFlutterBinding.ensureInitialized();
+  AppErrorHandler.instance.initialize();
+
+  runZonedGuarded(
+    () => runApp(const MyApp()),
+    AppErrorHandler.instance.handleUncaughtError,
+  );
 }
 
 class MyApp extends StatelessWidget {
